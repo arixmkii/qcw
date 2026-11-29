@@ -14,8 +14,8 @@ env:
   CLI_SHA: c48360f51c53d2029ab6721ad4d012f9e14df846 # v29.10.1
   CLI_VERSION: 29.10.1
   COMPOSE_GITURL: https://github.com/docker/compose.git
-  COMPOSE_SHA: aee88dcde588d9dc7d8d2902f97b6b5502fdb771 # v5.8.0
-  COMPOSE_VERSION: 5.8.0
+  COMPOSE_SHA: 60046ef6022f64924562cb01806aaee0353ea5a1 # v5.8.1
+  COMPOSE_VERSION: 5.8.1
 jobs:
   build:
     runs-on: ubuntu-latest
