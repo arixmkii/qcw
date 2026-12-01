@@ -7,7 +7,7 @@ on:
         description: QEMU version"
         value: ${{ jobs.build.outputs.qemu_version }}
 env:
-  QEMU_VERSION: 11.1.3
+  QEMU_VERSION: 11.1.4
   MSYS: "winsymlinks:native"
 jobs:
   build:
