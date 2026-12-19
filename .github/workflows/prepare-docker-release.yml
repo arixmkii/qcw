@@ -11,8 +11,8 @@ on:
         value: ${{ jobs.build.outputs.compose_version }}
 env:
   CLI_GITURL: https://github.com/docker/cli.git
-  CLI_SHA: c48360f51c53d2029ab6721ad4d012f9e14df846 # v29.10.1
-  CLI_VERSION: 29.10.1
+  CLI_SHA: 57d3ebd50e85d419aea23dcbab0d012e0863e930 # v29.10.2
+  CLI_VERSION: 29.10.2
   COMPOSE_GITURL: https://github.com/docker/compose.git
   COMPOSE_SHA: 60046ef6022f64924562cb01806aaee0353ea5a1 # v5.8.1
   COMPOSE_VERSION: 5.8.1
