@@ -105,7 +105,7 @@ Version `11.2.0` with 3 patch sets:
 #### `sshocker`
 
 Version `0.3.11` with 1 patch set:
-* Correctly detect native sftp-server on Windows.
+* Correctly detect native sftp-server on Windows https://github.com/lima-vm/sshocker/pull/121.
 
 ## How to use QEMU
 
