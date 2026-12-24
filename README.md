@@ -78,7 +78,7 @@ Version `0.0.13`. Rebuilt for Windows amd64 platform with 1 patch set:
 
 #### `Lima`
 
-Version `2.3.1` with 1 patch set:
+Version `2.3.2` with 1 patch set:
 * Support WSL2 as a replacement for msys2/cygwin;
 * Update `sshocker` to a patched version.
 

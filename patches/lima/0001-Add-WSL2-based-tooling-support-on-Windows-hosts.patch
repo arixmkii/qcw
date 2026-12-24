@@ -84,14 +84,6 @@ diff --git a/pkg/hostagent/hostagent.go b/pkg/hostagent/hostagent.go
 index 300c4c00..72e9df30 100644
 --- a/pkg/hostagent/hostagent.go
 +++ b/pkg/hostagent/hostagent.go
-@@ -34,6 +34,7 @@ import (
- 	"github.com/lima-vm/lima/v2/pkg/driver/external/server"
- 	"github.com/lima-vm/lima/v2/pkg/driverutil"
- 	"github.com/lima-vm/lima/v2/pkg/freeport"
-+	"github.com/lima-vm/lima/v2/pkg/fsutil"
- 	guestagentapi "github.com/lima-vm/lima/v2/pkg/guestagent/api"
- 	guestagentclient "github.com/lima-vm/lima/v2/pkg/guestagent/api/client"
- 	hostagentapi "github.com/lima-vm/lima/v2/pkg/hostagent/api"
 @@ -303,18 +304,21 @@ func writeSSHConfigFile(sshPath, instName, instDir, instSSHAddress string, sshLo
  # Modifications to this file will be lost on restarting the Lima instance.
  `)

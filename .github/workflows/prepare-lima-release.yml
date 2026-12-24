@@ -20,8 +20,8 @@ on:
         value: ${{ jobs.build.outputs.alpine_wsl_version }}
 env:
   LIMA_GITURL: https://github.com/lima-vm/lima.git
-  LIMA_SHA: f8690914727e1c9bce6242bdb8b07beba2fa3227 # v2.3.1
-  LIMA_VERSION: 2.3.1
+  LIMA_SHA: a094b82c023736d0a1f19016c8c0220e8f0e2843 # v2.3.2
+  LIMA_VERSION: 2.3.2
 jobs:
   call-prepare-alpine-wsl:
     uses: ./.github/workflows/prepare-alpine-wsl-release.yml
